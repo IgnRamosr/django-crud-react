@@ -1,0 +1,42 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+**/serviceAccountKey.json
+
+# --- Python / Django ---
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+staticfiles/
+media/
+
+# --- Node ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+
+# --- servidor-imagenes uploads ---
+servidor-imagenes/subidas/*
+!servidor-imagenes/subidas/.gitkeep
+
+# --- Flutter / Dart ---
+hs_difusiones/.dart_tool/
+hs_difusiones/.flutter-plugins
+hs_difusiones/.flutter-plugins-dependencies
+hs_difusiones/build/
+hs_difusiones/.idea/
+hs_difusiones/**/*.iml
+hs_difusiones/android/.gradle/
+hs_difusiones/android/.kotlin/
+hs_difusiones/android/local.properties
+
+# --- Editors / OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

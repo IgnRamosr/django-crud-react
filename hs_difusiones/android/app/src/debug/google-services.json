@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873788556813",
+    "project_id": "tutorial-push-web-9aaeb",
+    "storage_bucket": "tutorial-push-web-9aaeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873788556813:android:f456e4e6fa86a5e1a23744",
+        "android_client_info": {
+          "package_name": "com.example.hs_difusiones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsQlQMxGW9-zGdc8SbgMC1vg6d5NQJ8SE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
